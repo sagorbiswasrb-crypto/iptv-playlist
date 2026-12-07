@@ -770,4 +770,6 @@ https://181.78.79.131:8000/play/a0q9
 https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_sd/index.m3u8
 #EXTINF:54,DD Sports
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
+#EXTINF:54,Drone TV
+https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8
 

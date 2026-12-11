@@ -1,22 +1,14 @@
 #EXTM3U
-#EXTINF:54,Azan TV
-https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8
-#EXTINF:54,Somoy tv
-https://tvsen5.aynaott.com/somoytv/tracks-v1a1/mono.m3u8
-#EXTINF:54,BTV
-https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
-#EXTINF:54,
-https://drk6xq0vhn.gpcdn.net/hls/asian_tv.m3u8
-#EXTINF:54,Asian TV
-https://drk6xq0vhn.gpcdn.net/hls/asian_tv.m3u8
-#EXTINF:54,Bangla TV
-https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8
-#EXTINF:54,Banglar Kotha
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglarkontho.stream/tracks-v1a1/mono.m3u8
 #EXTINF:54,Jamuna TV
 https://tvsen6.aynaott.com/KGdZEdA7qQ43dmPkgk1j/index.m3u8?e=1784102531&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d17e86aa2e6745043e84e0547d4fb69a
 #EXTINF:54,ATN News
 https://tvsen6.aynaott.com/da6WMXAk/index.m3u8?e=1784102557&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=11c7f2ed16c910de7308032faaf7a7ec
+#EXTINF:60,ATN Bangla
+https://tvsen5.aynaott.com/atnbangla/index.m3u8
+#EXTINF:60,ATN Bangla 2
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8
+#EXTINF:60,Atn Bangla
+https://tvsen5.aynaott.com/atnbangla/index.m3u8
 #EXTINF:54,News 24 BD
 https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8?e=1784102534&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=ff40b53535a0e90b724ac25ff41c590c
 #EXTINF:54,DBC News
@@ -55,8 +47,6 @@ https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
 https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
 #EXTINF:87,Deshi TV (720p)
 https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
-#EXTINF:54,Nexus TV (576p)
-https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
 #EXTINF:24,Shanonda
 http://27.124.71.27/Zee_Bangla/tracks-v1a1/mono.m3u8
 #EXTINF:54,NEXUS TV
@@ -95,8 +85,6 @@ https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8
 #EXTINF:60,Enter 10 Bangla
 https://live-bangla.akamaized.net/liveabr/playlist.m3u8
-#EXTINF:60,Atn Bangla
-https://tvsen5.aynaott.com/atnbangla/index.m3u8
 #EXTINF:60,Gazi Tv
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
 #EXTINF:60,Mattrivumi
@@ -105,14 +93,14 @@ http://live.playmax.live/matribhumi/index.m3u8
 http://alvetv.com/moviebanglatv/8080/index.m3u8
 #EXTINF:60,Nan Tv
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
-#EXTINF:60,Zee Bangla
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
-#EXTINF:60,Zee Bangla Cinema
+#EXTINF:54,Zee Bangla Cinema
 https://server.zillarbarta.com/ZBCINEMA/index.m3u8
 #EXTINF:60,Zee Bangla Music
 https://server.zillarbarta.com/zbmusic/index.m3u8
 #EXTINF:60,Zee Bangla Cartoon
 https://server.zillarbarta.com/zbcatun/video.m3u8
+#EXTINF:54,Zee Bangla HD
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
 #EXTINF:60,Star Jalsa
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 #EXTINF:60,Star Jalsa Movies
@@ -129,23 +117,7 @@ https://mumt05.tangotv.in/87NeALx2RUPASIBANGLA/index.m3u8
 https://server.playontv.in/raatdinbangla/index.m3u8
 #EXTINF:60,R Plus Gold Bangla
 https://vglivessai.akamaized.net/ptnr-lg/title-Rplus_Gold/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/33172241-82f7-4c91-8ae8-4754309b66a0/index.m3u8
-#EXTINF:60,ATN Bangla
-https://tvsen5.aynaott.com/atnbangla/index.m3u8
-#EXTINF:60,ATN Bangla 2
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8
-#EXTINF:60,Mattrivumi
-http://live.playmax.live/matribhumi/index.m3u8
-#EXTINF:60,Sony 8
-http://27.124.71.27/Sony_Aath/index.m3u8
-#EXTINF:60,Sonar Bangla
-https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
-#EXTINF:60,Sangeet Bangla
-https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8
-#EXTINF:60,Ruposhi Bangla
-https://mumt05.tangotv.in/87NeALx2RUPASIBANGLA/index.m3u8
-#EXTINF:60,Raat Din Bangla
-https://server.playontv.in/raatdinbangla/index.m3u8
-#EXTINF:60,R Plus Gold Bangla
+#EXTINF:60,R Chanel S
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
 #EXTINF:60,Probashi Tv Bangla
 http://158.69.24.53:8080/probashi_tv/index.m3u8
@@ -264,7 +236,6 @@ https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-15
 #EXTINF:54, CGTN Document
 https://english-livebkali.cgtn.com/live/doccgtn_1.m3u8#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,https://i.mjh.nz/PlutoTV/all.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,https://i.mjh.nz/PlutoTV/all.xml.gz"
 #PLAYLIST:Popular Movies IPTV - CODECS.COM
-
 #EXTINF:54,Amarican Horror Movie
 http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
 #EXTINF:54,AsiaNet Tv
@@ -395,8 +366,6 @@ http://alvetv.com/moviebanglatv/8080/index.m3u8
 https://mumt06.tangotv.in/qYyB8fXVB4UMOVIES/index.m3u8?checkedby:iptvcat.net
 #EXTINF:54,Zee Cinema HD
 https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
-#EXTINF:54,Zee Bangla Cinema
-https://server.zillarbarta.com/ZBCINEMA/index.m3u8
 #EXTINF:54,Vission
 http://103.85.204.205:1935/VISIONMEDIA/live/playlist.m3u8
 #EXTINF:54,Star Trek 
@@ -407,10 +376,6 @@ http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
 https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
 #EXTINF:54,Star Maa Movies
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
-#EXTINF:54,Star Jalsa
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
-#EXTINF:54,Star Jalsa Movies
-https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8
 #EXTINF:54,Sony Kal
 https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:54,Sony 8
@@ -441,12 +406,8 @@ http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
 #EXTINF:54,Tele Cine Prime
 http://45.185.15.154:9080/stream/28/index.m3u8
-#EXTINF:54,Star Action
-http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
 #EXTINF:54,Star Jalsha_Movie
 https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8
-#EXTINF:54,Raat Din Bangla
-https://server.playontv.in/raatdinbangla/index.m3u8
 #EXTINF:54,R Plus Gold Bangla
 https://vglivessai.akamaized.net/ptnr-lg/title-Rplus_Gold/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/33172241-82f7-4c91-8ae8-4754309b66a0/index.m3u8
 #EXTINF:54,Punjabi Gold
@@ -473,8 +434,6 @@ https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
 https://freem3u.xyz/api/live/play.m3u8?vid=181
 #EXTINF:54,Animel Planet
 https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8
-#EXTINF:54,Zee Bangla
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
 #EXTINF:54,Zee24
 https://d2dsoyvkr33m05.cloudfront.net/index_1.m3u8
 #EXTINF:54,Bangla Plus HD Movie
@@ -551,8 +510,6 @@ https://afrafhls.wns.live/hls/stream.m3u8
 https://zecetv.ilink.ro:8088/hls/live.m3u8
 #EXTINF:54,Zee Action
 http://103.175.73.12:8080/live/270/270_0.m3u8
-#EXTINF:54,Zee Bangla HD
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
 #EXTINF:54,Studio One
 https://cdn.pishow.tv/ott/live/276/master.m3u8
 #EXTINF:54,Red Bull TV
@@ -575,8 +532,6 @@ http://live.playmax.live/matribhumi/index.m3u8
 https://fta.ektv.in/live/21/master.m3u8
 #EXTINF:54,Jungle Book
 https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
-#EXTINF:54,Mattrivumi
-http://live.playmax.live/matribhumi/index.m3u8
 #EXTINF:54,Movie Bangla
 http://alvetv.com/moviebanglatv/8080/index.m3u8
 #EXTINF:54,UTV HD
@@ -654,8 +609,7 @@ https://d1rc86nwwc9fag.cloudfront.net/260723/smil:colorssuper1.smil/playlist.m3u
 #EXTM3U
 #EXTINF:54, Joo Music
 https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
-#EXTINF:54, Zee Bangla Music
-https://server.zillarbarta.com/zbmusic/index.m3u8
+
 #EXTINF:54, YRF Music
 https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8
 #EXTINF:54, Studio one music

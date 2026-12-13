@@ -1332,8 +1332,8 @@ https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae04
 http://41.205.93.154/HALLMARK/index.m3u8
 #EXTINF:-1 tvg-id="HBOAsia.sg@SD" tvg-name="HBO" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo.png" tvg-chno="673" channel-id="HBOAsia.sg@SD" tvg-country="SG" tvg-language="eng" group-title="International",HBO
 http://45.228.234.30:16000/play/a008/index.m3u8
-#EXTINF:-1 tvg-id="custom.hbo2" tvg-name="HBO 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2.png" tvg-chno="674" channel-id="custom.hbo2" tvg-country="US" tvg-language="eng" group-title="International",HBO 2
-http://190.108.91.206:9050/play/a035/index.m3u8
+#EXTINF:-1 tvg-id="custom.hbo2" tvg-name="HBO 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2.png" channel-id="custom.hbo2" tvg-country="US" tvg-language="eng" group-title="Backup",HBO 2
+https://tvsen3.aynaott.com/u3NjUrny/index.m3u8
 #EXTINF:-1 tvg-id="custom.hbosur2" tvg-name="HBO Sur 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo.png" tvg-chno="675" channel-id="custom.hbosur2" tvg-country="US" tvg-language="spa" group-title="International",HBO Sur 2
 http://45.188.229.33:8000/play/a12r/index.m3u8
 #EXTINF:-1 tvg-id="custom.hollywoodhd" tvg-name="Hollywood" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hollywood-hd.png" tvg-chno="676" channel-id="custom.hollywoodhd" tvg-country="PT" tvg-language="por" group-title="International",Hollywood
@@ -2272,10 +2272,6 @@ https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8
 https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatchristmas-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-id="GTCPunjabi.in@SD" tvg-name="GTC Punjabi" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/gtc-punjabi.png" channel-id="GTCPunjabi.in@SD" tvg-country="IN" tvg-language="pan" group-title="Backup",GTC Punjabi
 https://cdn.ottlive.co.in/gtcpunjabi/index.m3u8
-#EXTINF:-1 tvg-id="custom.hbo2" tvg-name="HBO 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2.png" channel-id="custom.hbo2" tvg-country="US" tvg-language="eng" group-title="Backup",HBO 2
-http://45.228.234.30:16000/play/a009/index.m3u8
-#EXTINF:-1 tvg-id="custom.hbo2" tvg-name="HBO 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2.png" channel-id="custom.hbo2" tvg-country="US" tvg-language="eng" group-title="Backup",HBO 2
-https://tvsen3.aynaott.com/u3NjUrny/index.m3u8
 #EXTINF:-1 tvg-id="HUMSitaray.pk" tvg-name="HUM Sitaray" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hum-sitaray.png" channel-id="HUMSitaray.pk" tvg-country="PK" tvg-language="urd" group-title="Backup",HUM Sitaray
 https://drk6xq0vhn.gpcdn.net/hls/hum_sitaray.m3u8
 #EXTINF:-1 tvg-id="HumTV.pk" tvg-name="Hum TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hum-tv.png" channel-id="HumTV.pk" tvg-country="PK" tvg-language="urd" group-title="Backup",Hum TV

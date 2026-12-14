@@ -3088,3 +3088,92 @@ https://master-proxy.wispy-boat-fc77.workers.dev/?url=http%3A%2F%2Fmaxotts.maxdi
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8
 #EXTINF:-1 tvg-id="hbosignature.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hbo_signature.png" group-title="Movies",HBO Signature
 http://tv.cloudcdn.me/live.ts?channelId=93744&uid=10223&deviceMac=00%3A1A%3A79%3A07%3A07%3A43
+#EXTINF:54,Action
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
+#EXTINF:54,AXN Movie 2
+http://50.7.120.34:8080/AXN_BLACK/index.m3u8
+#EXTINF:54,AXN US
+http://88.212.15.50/live/test_black/playlist.m3u8
+#EXTINF:54,Trema Action
+https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
+#EXTINF:54,WB Tv
+http://88.212.15.50/live/warner_tv/index.m3u8
+#EXTINF:54,WB South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
+#EXTINF:54,ViaFree Movies
+https://jmp2.uk/plu-62f64ec9eb1045000728cad6.m3u8
+#EXTINF:54,TeleCine Action
+http://46.151.196.223:14326
+#EXTINF:54,Sony one Action
+https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8
+#EXTINF:54,Sony One Comedy
+https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8
+#EXTINF:54,Sony Movie US
+https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
+#EXTINF:54,SL 1
+https://slonehls.wns.live/hls/stream.m3u8
+#EXTINF:54,SL 2
+https://sltwohls.wns.live/hls/stream.m3u8
+#EXTINF:54,Movie Spear
+https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
+#EXTINF:54,Movie Action
+#EXTINF:54,HBO Asia SD
+https://tinyurl.com/yn3d3rmd
+#EXTINF:54,Cinex
+https://gcinemahls.wns.live/hls/stream.m3u8
+#EXTINF:54,Cosmos Action
+https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8
+#EXTINF:54,Colour Cineplex
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
+#EXTINF:54,Cent Action
+https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8
+#EXTINF:54,Star Trek 
+https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8
+#EXTINF:54,Star tek Movie
+https://jmp2.uk/plu-6400c2a6cb41a40008dbe5bc.m3u8
+#EXTINF:54,Punjabi Gold
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6e14bac6d0384e129521a4d005188bfb/index.m3u8
+#EXTINF:54,On Movie
+https://freem3u.xyz/api/live/play.m3u8?vid=181
+#EXTINF:54,Action Holiwood Movie
+https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
+#EXTINF:54,Telecine Action
+http://46.151.196.223:14326
+#EXTINF:54,Movie Action
+https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
+#EXTINF:54,American Horrors
+http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
+#EXTINF:54,UTV HD
+https://em4qj6nedyvg-hls-live.wmncdn.net/utv/ab2de115318ae40bdd434e193a2f2e7f.sdp/playlist.m3u8
+#EXTINF:54,E Plus Gold Bangla
+https://stream.ottlive.co.in/rplusgold/index.m3u8
+#EXTINF:54,Hidost
+https://cdn.pishow.tv/ott/live/224/master.m3u8
+#EXTINF:54,Goldmine Action
+https://fta.ektv.in/live/584/master.m3u8
+#EXTINF:54,Bollygold Movie
+https://jmp2.uk/stvp-IN4000600Q
+#EXTINF:54,American Ninja Warrior
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
+#EXTINF:54,Kairali Movie
+https://mumt01.tangotv.in/O5aw8Zn3WETV/index.m3u8
+#EXTINF:54,Color Super
+https://d1rc86nwwc9fag.cloudfront.net/260723/smil:colorssuper1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:54, Desi Music
+https://desichannel.kableone.com/desichannel/master.m3u8
+#EXTINF:54,sport_5_gold
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
+#EXTINF:54,sport_5_max
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
+#EXTINF:54,sport_5_plus
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8
+#EXTINF:54,Sports TV
+https://live.koryocdn.org/sports/index.m3u8
+#EXTINF:54,Belin Sports
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:54,Belin Sports 2
+https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
+#EXTINF:54,WOF
+https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:60,APT Ananda
+https://amg01448-samsungin-abpananda-samsungin-ad-pw.amagi.tv/playlist/amg01448-samsungin-abpananda-samsungin/playlist.m3u8

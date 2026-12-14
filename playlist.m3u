@@ -893,7 +893,7 @@ http://27.124.71.27/beIN_Sports_1/index.m3u8
 #EXTINF:-1 tvg-id="custom.beinsports2" tvg-name="beIN SPORTS 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-2.png" tvg-chno="441" channel-id="custom.beinsports2" tvg-country="QA" tvg-language="ara" group-title="Sports",beIN SPORTS 2
 http://27.124.71.27/beIN_Sports_2/index.m3u8
 #EXTINF:-1 tvg-id="custom.beinsports3" tvg-name="beIN SPORTS 3" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-3-517e8a74a2.png" tvg-chno="442" channel-id="custom.beinsports3" tvg-country="QA" tvg-language="ara" group-title="Sports",beIN SPORTS 3
-http://27.124.71.27/beIN_Sports_3/index.m3u8
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.beinsports4" tvg-name="BEIN SPORTS 4" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-4-int.png" tvg-chno="443" channel-id="custom.beinsports4" tvg-country="QA" tvg-language="ara" group-title="Sports",BEIN SPORTS 4
 http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/78381.ts
 #EXTINF:-1 tvg-id="custom.beinsports5" tvg-name="BEIN SPORTS 5" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-5-int.png" tvg-chno="444" channel-id="custom.beinsports5" tvg-country="QA" tvg-language="ara" group-title="Sports",BEIN SPORTS 5
@@ -2974,8 +2974,6 @@ https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=31467150
 http://138.121.15.230:9002/NAT-GEO/index.m3u8
 #EXTINF:54, Love The Planet
 https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8
-
-http://88.212.7.14/live/animal_hun/index.m3u8
 #EXTINF:54, Pluto TV Animal
 https://jmp2.uk/plu-5d767ae7b456c8cf265ce922.m3u8
 #EXTINF:54, Wild Life
@@ -3131,3 +3129,13 @@ https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:60,APT Ananda
 https://amg01448-samsungin-abpananda-samsungin-ad-pw.amagi.tv/playlist/amg01448-samsungin-abpananda-samsungin/playlist.m3u8
+NTV Hit
+https://cdn.ntv.ru/th_hit/playlist.m3u8
+United TV
+https://em4qj6nedyvg-hls-live.wmncdn.net/utv/ab2de115318ae40bdd434e193a2f2e7f.sdp/playlist.m3u8
+Chile TV
+https://v2.tustreaming.cl/chilechannel/index.m3u8
+ChinaTravel
+https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
+Interval TV
+https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8

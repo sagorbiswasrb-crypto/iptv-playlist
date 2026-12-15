@@ -3117,13 +3117,61 @@ https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:60,APT Ananda
 https://amg01448-samsungin-abpananda-samsungin-ad-pw.amagi.tv/playlist/amg01448-samsungin-abpananda-samsungin/playlist.m3u8
-NTV Hit
+#EXTINF:54,NTV Hit
 https://cdn.ntv.ru/th_hit/playlist.m3u8
-United TV
+#EXTINF:54,United TV
 https://em4qj6nedyvg-hls-live.wmncdn.net/utv/ab2de115318ae40bdd434e193a2f2e7f.sdp/playlist.m3u8
-Chile TV
+#EXTINF:54,Chile TV
 https://v2.tustreaming.cl/chilechannel/index.m3u8
-ChinaTravel
+#EXTINF:54,ChinaTravel
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
-Interval TV
+#EXTINF:54,Interval TV
 https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:54,Gold Star Movie
+https://moviethls.wns.live/hls/stream.m3u8
+#EXTINF:54,Star Movis Bein
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
+#EXTINF:54,Sony one Hit action
+https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8
+#EXTINF:54,Sony one Blacklist
+https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8
+#EXTINF:54,Sony one Favoris
+https://49d735318d6b4c30a24a7997ea594e1b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-820-FR-SONYONEFAVORIS-LG_FR/playlist.m3u8
+#EXTINF:54,Zee Khannada
+https://yuppnimresmum.akamaized.net/28072023/smil:zeekannadahd.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:54,Zee Bhakti
+https://server.zillarbarta.com/zbbhakti/index.m3u8
+#EXTINF:54,HBO Plus
+https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8
+#EXTINF:54,HBO Pop
+https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8
+#EXTINF:54,HBO Mundi
+https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8
+#EXTINF:54,HBO Asia Hd
+https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd
+#EXTINF:54,HBO Asia
+http://antm.dynu.net:14285/rtp/232.84.1.19:8088
+#EXTINF:54,HBO 2
+https://streaming.sattvgo.com.br/HBO2/playlist.m3u8
+#EXTINF:54,HBO Max
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
+#EXTINF:54,50 Cent Action
+https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8
+#EXTINF:54,Bein Movies Action
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
+#EXTINF:54,Filmbox Love
+https://webtvstream.bhtelecom.ba/filmbox_stars.m3u8
+#EXTINF:54,Filmbox Hits
+https://nosignal1.antenaplay.ro/hls/fb-hits-sd/index.m3u8
+#EXTINF:54,Filmbox premium
+https://webtvstream.bhtelecom.ba/filmbox_premium.m3u8
+#EXTINF:54,Anjan Tv
+https://anjan.vstream.online/anjanorg/ngrp:anjan_hdall/playlist.m3u8
+#EXTINF:54,Asian Crush
+https://linear-900.frequency.stream/dist/cineverse/900/hls/master/playlist.m3u8
+#EXTINF:54,Discovery Channel Itali
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
+#EXTINF:54,Discovery Channel Middel East
+http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
+#EXTINF:54,Discovery Channel Asia
+http://antm.dynu.net:14285/rtp/232.84.1.47:8262

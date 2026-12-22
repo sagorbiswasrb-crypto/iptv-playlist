@@ -1653,7 +1653,7 @@ https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
 #EXTINF:-1 tvg-id="DiscoveringChina.cn@SD" tvg-name="Discovering China" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovering-china-7465b835f4.png" tvg-chno="819" channel-id="DiscoveringChina.cn@SD" tvg-country="CN" tvg-language="eng;zho" group-title="Documentaries",Discovering China
 https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
 #EXTINF:-1 tvg-id="custom.discoveryhd" tvg-name="Discovery" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery.png" tvg-chno="820" channel-id="custom.discoveryhd" tvg-country="INT" tvg-language="eng" group-title="Documentaries",Discovery
-https://tvsen3.aynaott.com/Zht5VqBb/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8
 #EXTINF:-1 tvg-id="DocuBayTV.in" tvg-name="DocuBay TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/docubay-tv.png" tvg-chno="821" channel-id="DocuBayTV.in" tvg-country="IN" tvg-language="eng" group-title="Documentaries",DocuBay TV
 https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/playlist.m3u8
 #EXTINF:-1 tvg-id="DocuBox.nl@SD" tvg-name="DocuBox" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/docubox-8c75e6cd45.png" tvg-chno="822" channel-id="DocuBox.nl@SD" tvg-country="NL" tvg-language="eng;pol;rus" group-title="Documentaries",DocuBox

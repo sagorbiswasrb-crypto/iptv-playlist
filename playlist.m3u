@@ -3163,6 +3163,8 @@ https://webtvstream.bhtelecom.ba/filmbox_premium.m3u8
 https://anjan.vstream.online/anjanorg/ngrp:anjan_hdall/playlist.m3u8
 #EXTINF:54,Asian Crush
 https://linear-900.frequency.stream/dist/cineverse/900/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.cz@SD" tvg-language="und" channel-id="DiscoveryChannel.cz@SD" tvg-logo="logos/discovery-channel-czech-republic-1c5cac427a.png" tvg-country="CZ" group-title="Documentary & Wildlife" tvg-name="Discovery Channel (Czech Republic)",Discovery Channel (Czech Republic)
+http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
 #EXTINF:54,Discovery Channel Itali
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
 #EXTINF:54,Discovery Channel Middel East

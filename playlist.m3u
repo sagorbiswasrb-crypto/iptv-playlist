@@ -3359,3 +3359,63 @@ https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master
 https://toonixhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="CCTVWorldGeography.cn@SD" tvg-logo="https://i.imgur.com/V2ncOXi.png" group-title="Education",CCTV-World Geography SD (1080p)
 http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="BRTV Cartoon.cn@SD" tvg-logo="https://i.imgur.com/t8X4wPZ.png" group-title="Kids",BRTV Kaku Childrens Channel (1080p)
+http://221.120.140.115:8000/play/a01f
+#EXTINF:-1 tvg-id="CCTV8K.cn@HD" tvg-logo="https://i.imgur.com/fxVPMJF.png" group-title="Undefined",CCTV-8K HD (1080p)
+http://192.151.150.154/live/cctv8k.m3u8
+#EXTINF:-1 tvg-id="CCTVGolfTennis.cn@HD" tvg-logo="https://i.imgur.com/iqJJTmH.png" group-title="Sports",CCTV-Golf & Tennis (1080p)
+http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTVStormFootball.cn@HD" tvg-logo="https://i.imgur.com/Fy6HkX0.png" group-title="Sports",CCTV-Storm Football (1080p)
+http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTVWeaponTechnology.cn@HD" tvg-logo="https://i.imgur.com/QlF96eS.png" group-title="Documentary",CCTV-Weapon & Technology (1080p)
+http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="ChinaenVivo.cn@SD" tvg-logo="https://i.imgur.com/xN3thUv.png" group-title="Culture;Documentary",China en Vivo (1080p)
+https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8
+#EXTINF:-1 tvg-id="ChinaTravel.cn@SD" tvg-logo="https://i.imgur.com/vSgY3CD.png" group-title="Culture;Documentary;Travel",China Travel (1080p)
+https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
+#EXTINF:-1 tvg-id="ChineMerveille.cn@SD" tvg-logo="https://i.imgur.com/FlbLRC4.png" group-title="Culture;Documentary",Chine Merveille (1080p)
+https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8
+#EXTINF:-1 tvg-id="ChuxiongNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/chuxiongtv.jpg" group-title="News",Chuxiong News Channel [Not 24/7]
+http://hwapi.yntv.net/ew265l/848y54.m3u8
+#EXTINF:-1 tvg-id="DiscoveringChina.cn@SD" tvg-logo="https://i.imgur.com/wr2bLaA.png" group-title="Culture;Documentary",Discovering China (1080p)
+https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
+#EXTINF:-1 tvg-id="TVBRICSChinese.cn@SD" tvg-logo="https://i.imgur.com/896132Z.png" group-title="General",TV BRICS Chinese (1080p)
+https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at@AU" tvg-language="und" channel-id="RedBullTV.at@AU" tvg-logo="logos/red-bull-tv-au-4ec4c704c2.png" tvg-country="AT" group-title="Austria" tvg-name="Red Bull TV AU",Red Bull TV AU
+https://db34cc6127ac459db55cab5f97cd66b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-680-WORBAUENFAST-WHALETVPLUS/680/whaletvplus/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at@BR" tvg-language="und" channel-id="RedBullTV.at@BR" tvg-logo="logos/red-bull-tv-br-4ec4c704c2e362eb256f.png" tvg-country="AT" group-title="Austria" tvg-name="Red Bull TV BR",Red Bull TV BR
+https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at@DE" tvg-language="und" channel-id="RedBullTV.at@DE" tvg-logo="logos/red-bull-tv-de-4ec4c704c2e362eb256f.png" tvg-country="AT" group-title="Austria" tvg-name="Red Bull TV DE",Red Bull TV DE
+https://46cfeb23c7f74853bba7a256655a3119.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-582-WORBDACHDEFAST-WHALETVPLUS/582/whaletvplus/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at@ES" tvg-language="und" channel-id="RedBullTV.at@ES" tvg-logo="logos/red-bull-tv-es-4ec4c704c2e362eb256f.png" tvg-country="AT" group-title="Austria" tvg-name="Red Bull TV ES",Red Bull TV ES
+https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at@US" tvg-language="und" channel-id="RedBullTV.at@US" tvg-logo="logos/red-bull-tv-us-4ec4c704c2e362eb256f.png" tvg-country="AT" group-title="Austria" tvg-name="Red Bull TV US",Red Bull TV US
+https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="custom.espncolombia" channel-id="custom.espncolombia" tvg-language="spa" tvg-logo="logos/espn-latin-america-colombia-e2f56d64d47335b5a64f.png" tvg-country="CO" group-title="Colombia" tvg-name="ESPN Colombia",ESPN Colombia
+http://181.205.130.194:4000/play/a08n
+#EXTINF:-1 tvg-id="HBO.cz@SD" tvg-language="und" channel-id="HBO.cz@SD" tvg-logo="logos/hbo-czech-republic-eb91a42c95.png" tvg-country="CZ" tvg-content="Movies" group-title="Czech Republic" tvg-name="HBO (Czech Republic)",HBO (Czech Republic)
+http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO2.cz@SD" tvg-language="und" channel-id="HBO2.cz@SD" tvg-logo="logos/hbo-2.png" tvg-country="CZ" tvg-content="Movies" group-title="Czech Republic" tvg-name="HBO 2",HBO 2
+http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO3.cz@SD" tvg-language="und" channel-id="HBO3.cz@SD" tvg-logo="logos/hbo-3-13a578a1a8.png" tvg-country="CZ" tvg-content="Movies" group-title="Czech Republic" tvg-name="HBO 3",HBO 3
+http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="custom.bdix.4k-travel-us" channel-id="custom.bdix.4k-travel-us" tvg-language="eng" tvg-logo="logos/4k-travel.png" tvg-country="US" group-title="Documentary & Wildlife" tvg-name="4K Travel",4K Travel
+https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_HLS/master.m3u8
+#EXTINF:-1 tvg-id="AsharqDocumentary.sa@SD" tvg-language="ara" channel-id="AsharqDocumentary.sa@SD" tvg-logo="logos/asharq-documentary-1b34effe5d.png" tvg-country="SA" group-title="Documentary & Wildlife" tvg-name="Asharq Documentary",Asharq Documentary
+https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="AutenticHistory.de@SD" tvg-language="eng" channel-id="AutenticHistory.de@SD" tvg-logo="logos/autentic-history.png" tvg-country="DE" group-title="Documentary & Wildlife" tvg-name="Autentic History",Autentic History
+https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8
+#EXTINF:-1 tvg-id="AxMen.us" channel-id="AxMen.us" tvg-language="eng" tvg-logo="logos/ax-men.png" tvg-country="US" group-title="Documentary & Wildlife" tvg-name="Ax Men",Ax Men
+https://bcadcc64.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BeE1lbl9ITFM/playlist.m3u8?ads.wurl_channel=1634&ads.wurl_name=AxMen&ads.coppa=0&ads.psid=%7BPSID%7D&ads.targetopt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.consent=%7BTC_STRING%7D
+#EXTINF:-1 tvg-id="RealWild.uk" channel-id="RealWild.uk" tvg-language="eng" tvg-logo="logos/real-wild.png" tvg-country="GB" group-title="Documentary & Wildlife" tvg-name="Real Wild",Real Wild
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-realwild-tcl/playlist.m3u8
+#EXTINF:-1 tvg-id="WaterBear.ch@SD" tvg-language="eng" channel-id="WaterBear.ch@SD" tvg-logo="logos/waterbear-45ac070716.png" tvg-country="CH" group-title="Documentary & Wildlife" tvg-name="WaterBear",WaterBear
+https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-id="4Kurd.fr@SD" tvg-language="fas;kur" channel-id="4Kurd.fr@SD" tvg-logo="logos/4kurd-fc0383f503.png" tvg-country="FR" tvg-content="Music" group-title="France" tvg-name="4Kurd",4Kurd
+https://4kuhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-language="fra" tvg-id="Action.fr@SD" channel-id="Action.fr@SD" tvg-logo="logos/action-540p.png" tvg-country="FR" tvg-content="Movies" group-title="France" tvg-name="Action",Action
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="CityEdenKinoAction.ru@HD" channel-id="CityEdenKinoAction.ru@HD" tvg-language="und" tvg-logo="logos/city-eden-kinoaction-bb30b4455ea5c1f77fb2.png" tvg-country="RU" tvg-content="Movies" group-title="Russia" tvg-name="City Eden KinoAction [ ]",City Eden KinoAction [ ]
+https://cityeden.catcast.tv/content/41333/index.m3u8
+#EXTINF:-1 tvg-id="UrbanAction.us" channel-id="UrbanAction.us" tvg-language="eng" tvg-logo="logos/urban-action-7b1050a7b66295e47a32.png" tvg-country="US" group-title="United States" tvg-name="Urban Action",Urban Action
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7ad8ce96-5a3f-413e-ae15-7c2cef7bc8f8/manifest.m3u8

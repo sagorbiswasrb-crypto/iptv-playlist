@@ -1522,6 +1522,8 @@ http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
 http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98842.ts
 #EXTINF:-1 tvg-id="StarMovies.in@HD" tvg-name="Star Movies" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-movies-india-hd-1080p.png" channel-id="StarMovies.in@HD" tvg-country="IN" tvg-language="eng" group-title="Review",Star Movies
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/54.m3u8
+#EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae@SD" tvg-logo="https://i.imgur.com/JhT3k6R.png" group-title="Movies",Star Movies Middle East (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
 #EXTINF:-1 tvg-id="StarMoviesSelect.in@HD" channel-id="StarMoviesSelect.in@HD" tvg-language="eng" tvg-logo="logos/verified-star-movies-select-2b1d079564.png" tvg-country="IN" group-title="Review" tvg-name="Star Movies Select",Star Movies Select
 http://103.135.253.32:8080/STAR-MOVIES-SEL/index.m3u8
 #EXTINF:-1 tvg-id="StingrayClassicRock.ca@SD" tvg-name="Stingray Classic Rock" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/stingray-classic-rock.png" tvg-chno="755" channel-id="StingrayClassicRock.ca@SD" tvg-country="CA" tvg-language="eng" group-title="International",Stingray Classic Rock
@@ -3153,8 +3155,10 @@ https://streaming.sattvgo.com.br/HBO2/playlist.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
 #EXTINF:54,50 Cent Action
 https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8
-#EXTINF:54,Bein Movies Action
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
+#EXTINF:-1 tvg-id="beINMovies1Premiere.qa@SD" tvg-logo="https://i.imgur.com/SmAq8yM.png" group-title="Movies",beIN Movies 1 Premiere (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
+#EXTINF:-1 tvg-id="beINMovies2Action.qa@SD" tvg-logo="https://i.imgur.com/jMGd93V.png" group-title="Movies",beIN Movies 2 Action (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
 #EXTINF:54,Filmbox Love
 https://webtvstream.bhtelecom.ba/filmbox_stars.m3u8
 #EXTINF:54,Filmbox Hits
